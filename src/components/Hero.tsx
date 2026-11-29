@@ -24,8 +24,8 @@ export default function Hero({ onContactClick }: HeroProps) {
               <button className="btn btn--primary" onClick={onContactClick}>
                 Get in touch <ArrowRight />
               </button>
-              <a className="btn btn--ghost" href="#projects">
-                View selected work
+              <a className="btn btn--ghost" href="#case-studies">
+                Read case studies
               </a>
               <a
                 className="btn btn--ghost"
