@@ -6,10 +6,8 @@ export const profile = {
   shortName: 'Raj Vartak',
   title: 'Engineering & Product Development Leader',
   specializations: ['Structural Engineering', 'Product Architecture', 'Global Team Leadership'],
-  tagline:
-    'Mechanical Engineering Leader with 16+ years leading structural and fluid systems engineering across Zoomlion Heavy Industries, John Deere Harvester Works, CNH Industrial, and AGCO.',
   summary:
-    '16+ years leading structural and fluid systems engineering for excavators, cranes and harvesters, from first CAD sketch and FEA correlation to durability validation and launch.',
+    '16+ years of engineering and product development experience in construction equipment and agricultural machinery, from hands-on design and failure investigation to leading structural development for excavators.',
   email: 'hruturaj.vartak@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hruturajvartak/',
   photo: img('profile.jpg'),
@@ -17,18 +15,16 @@ export const profile = {
 
 /** Career impact metrics, shown in the hero. */
 export const heroMetrics = [
-  { value: '16+', label: 'years of engineering experience' },
-  { value: '12', label: 'person global engineering team, US and China' },
-  { value: '3', label: 'product launches, about 10–15% ahead of schedule' },
-  { value: '9 → 6', label: 'month development cycle on one excavator program' },
+  { value: '16+', label: 'years of engineering and product development experience' },
+  { value: '12', label: 'person engineering team across the US and China' },
+  { value: '33%', label: 'shorter development cycle on one excavator program (9 to 6 months)' },
+  { value: '61%', label: 'reduction in loading auger failures after corrective action' },
 ]
 
 export const companies = ['Zoomlion', 'John Deere', 'CNH Industrial', 'AGCO']
 
 export const standards = [
   'CE Marking (EN 280)',
-  'ANSI',
-  'CSA',
   'ISO 5006',
   'ISO 3471',
   'ISO 3449',
@@ -52,8 +48,8 @@ export type Job = { company: string; location: string; dates: string; roles: Rol
 export const professionalProfile = {
   heading: 'Engineering leadership grounded in product development',
   paragraphs: [
-    'My career spans 16+ years of engineering and product development across heavy mobile equipment, agricultural machinery and engineered structural systems. I progressed from component design and manufacturing support to leading international engineering teams responsible for structural development, product validation and production readiness.',
-    'My approach combines technical depth with engineering governance: understanding physical failure mechanisms, making disciplined design trade-offs, developing engineering capabilities and translating product requirements into reliable, manufacturable solutions.',
+    'I have 16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems. My career has progressed from hands-on mechanical design and failure investigation to leading a 12-person engineering team across the US and China.',
+    'At Zoomlion, I led structural development for excavators and compact equipment, with responsibility for technical decisions, engineering execution, design validation and production readiness. My approach is to understand operating loads and failure mechanisms early, and balance structural performance, reliability, cost and manufacturability.',
   ],
 }
 
@@ -67,24 +63,23 @@ export const experience: Job[] = [
         title: 'Engineering Manager, Structures',
         dates: 'April 2022 – March 2025',
         paragraphs: [
-          'I led a 12-person engineering team across the United States and China, responsible for structural development across excavator and compact equipment programs. My role combined technical direction, resource planning, engineering decisions and cross-functional coordination from concept development through validation and production release.',
-          'A central focus was improving how engineering work was executed. I established component-level design checklists, calculation and FEA review requirements, documentation standards and structured issue-closure practices. I also defined subsystem interface ownership across mechanical, hydraulic, electrical and controls teams to reduce integration problems earlier in development.',
-          'I worked closely with manufacturing engineering and suppliers to ensure structural designs could be fabricated, inspected and industrialized within existing production capabilities. My responsibilities also included departmental budgets, engineering software and tooling, capital equipment, external training and Teamcenter administration for BOM, drawing release and engineering change management.',
+          'I led a 12-person team of engineers, designers and an FEA analyst across the United States and China, responsible for structural development on excavator and compact equipment programs. The role covered technical direction, resource planning, engineering decisions and cross-functional coordination from concept through validation and production release.',
+          'I focused on how engineering work was executed. I established component-specific design checklists, documentation standards and FEA review criteria, and tracked design issues through resolution. I also defined subsystem interface ownership across mechanical, hydraulic, electrical and controls teams so integration problems surfaced earlier.',
+          'I worked with manufacturing engineering and suppliers so structural designs could be fabricated, inspected and industrialized within existing production capabilities. I also managed the department budget for engineering software, tooling, capital equipment and external training, and administered Teamcenter for BOM, drawing release and engineering change management.',
         ],
         outcomes: [
           { area: 'Product delivery', outcome: 'Three product launches approximately 10–15% ahead of schedule' },
-          { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six' },
-          { area: 'Structural optimization', outcome: '12% lower frame weight and 25% lower peak stress on a 15.5-ton RTS excavator structure' },
-          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% FEA-to-measured strain agreement on one prototype' },
-          { area: 'Product integration', outcome: 'Approximately 40% fewer integration issues and 40% fewer subsystem failures following corrective actions' },
-          { area: 'Product cost', outcome: '10% reduction through value analysis, value engineering and part standardization' },
+          { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six (about 33%)' },
+          { area: 'Structural optimization', outcome: '12% lower frame weight and 25% lower overall peak stress in analysis of a 15.5-tonne RTS upper frame design' },
+          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% agreement between FEA and measured strain on one prototype' },
+          { area: 'Subsystem reliability', outcome: 'Approximately 40% fewer subsystem failures following corrective actions' },
         ],
         afterOutcomes: [
-          'My technical involvement extended beyond structural design to hydraulic attachments, swing and travel drives, pump splitter gearboxes, subsystem packaging and supplier technical reviews.',
+          'Beyond structures, I supported hydraulic and power systems engineers by calculating structural loads, linkage forces and required cylinder forces for hydraulic system sizing. I also specified, sized and packaged swing gearboxes, travel drives and pump splitter gearboxes with suppliers, and designed structural components for a hydraulically actuated gripper attachment.',
         ],
         explore: [
-          { label: 'Structural optimization of a 15.5-ton RTS excavator', caseId: 'reduced-tail-swing-excavator' },
-          { label: 'Structural development and validation of a 3.5-ton excavator', caseId: 'zero-tail-swing-excavator' },
+          { label: 'Structural optimization of a 15.5-tonne RTS excavator', caseId: 'reduced-tail-swing-excavator' },
+          { label: 'Structural development and validation of a 3.5-tonne excavator', caseId: 'zero-tail-swing-excavator' },
         ],
       },
       {
@@ -98,7 +93,7 @@ export const experience: Job[] = [
         title: 'Mechanical Engineer II',
         dates: 'April 2019 – December 2021',
         paragraphs: [
-          'I designed structural and hydraulic components and assemblies for mini and compact excavators, balancing performance, packaging, manufacturability and cost. My work extended from engineering design and analysis to prototype validation, supplier coordination and production issue resolution, building the technical foundation for my subsequent leadership responsibilities.',
+          'I designed structural components and assemblies for mini and compact excavators and supported mechanical-hydraulic integration, balancing performance, packaging, manufacturability and cost. The work ran from design and analysis through prototype validation, supplier coordination and production issue resolution.',
         ],
       },
     ],
@@ -113,7 +108,7 @@ export const experience: Job[] = [
         dates: 'October 2014 – April 2019',
         paragraphs: [
           'My work supporting agricultural equipment development focused on structural reliability, component design and industrialization. I designed and validated welded steel frames and fabricated assemblies, collaborating with manufacturing, quality and supplier engineering teams to address design and production requirements.',
-          'One of my key assignments involved investigating recurring loading auger failures. The investigation identified insufficient weld root penetration as the underlying manufacturing issue. Working with suppliers on welding controls, standardized work instructions and process audits contributed to a 61% reduction in reported failures.',
+          'I investigated recurring loading auger failures, identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures.',
           'I also led the design and industrialization of injection-molded components, working with tooling suppliers on material selection and mold design reviews and supporting APQP and PPAP through volume production.',
         ],
         explore: [
@@ -206,17 +201,17 @@ export const competencies = [
     group: 'Product development and systems integration',
     items: [
       'DFMEA and DVP&R; 1,000+ cycle durability validation',
-      'Load-sense hydraulic and electro-hydraulic fluid systems',
+      'Mechanical-hydraulic systems integration: structural loads, linkage and cylinder forces',
       'Subsystem interface ownership and integration',
       'DFM, DFA, APQP and PPAP supplier qualification',
+      'PLM: Teamcenter for BOM, drawing release and change management',
     ],
   },
   {
     group: 'Digital engineering',
     items: [
-      'Digital twin implementation: sensors, edge computing, cloud and ML',
+      'Digital twin concepts: sensors, edge computing, cloud and ML',
       'Instrumented prototype testing and data acquisition',
-      'Teamcenter administration: BOM, drawing release and change management',
     ],
   },
 ]
@@ -239,7 +234,8 @@ export const leadershipPractices = [
   {
     title: 'People leadership and development',
     points: [
-      'Led a 12-person team of engineers, designers and FEA resources across the US and China.',
+      'Led a 12-person team of engineers, designers and an FEA analyst across the US and China.',
+      'Developed an Employee Development Program that was adopted by executive leadership and HR.',
       'Developed senior and lead engineers on technical and leadership tracks.',
       'Owned the department budget for tooling, software, capital equipment and external training.',
     ],
@@ -247,8 +243,8 @@ export const leadershipPractices = [
   {
     title: 'Technical governance',
     points: [
-      'Established component-level design checklists, calculation and FEA review requirements and documentation standards.',
-      'Tracked open issues to closure with structured issue-closure practices.',
+      'Established component-specific design checklists, documentation standards and FEA review criteria.',
+      'Introduced risk-based design approvals and tracked design issues through resolution.',
       'Implemented ECR and ECO change management through the production release gate, with Teamcenter for drawing release and BOM structure.',
     ],
   },
@@ -257,15 +253,16 @@ export const leadershipPractices = [
     points: [
       'Translated DFMEA failure modes into DVP&R test requirements.',
       'Ran 1,000+ cycle durability testing on instrumented prototypes.',
-      'Delivered three product launches about 10–15% ahead of schedule and cut one development cycle from nine months to six.',
+      'Moved simulation and prototype validation earlier, which helped cut one excavator development cycle from nine months to six.',
+      'Delivered three product launches about 10–15% ahead of schedule.',
     ],
   },
   {
     title: 'Cross-functional integration and continuous improvement',
     points: [
-      'Defined subsystem interface ownership across mechanical, hydraulic, electrical and controls engineers, contributing to about 40% fewer integration issues.',
+      'Coordinated engineering work across teams in the US and China.',
+      'Defined subsystem interface ownership across mechanical, hydraulic, electrical and controls engineers.',
       'Worked with manufacturing engineering and suppliers on DFM, DFA, weld and NDT specifications and fixture requirements.',
-      'Took 10% out of product cost through value analysis, value engineering and part standardization.',
     ],
   },
 ]
@@ -280,7 +277,7 @@ export type Project = {
 
 export const additionalProjects: Project[] = [
   {
-    title: '21-ton excavator digital twin',
+    title: '21-tonne excavator digital twin',
     summary: 'Durability and reliability monitoring for heavy structural systems under dynamic loads.',
     points: [
       'Sensor network for strain, vibration and pressure on structural components',
@@ -292,13 +289,13 @@ export const additionalProjects: Project[] = [
   },
   {
     title: 'Cabin ergonomics and visibility',
-    summary: 'Operator comfort, visibility and safety for an excavator cabin to ISO 5006.',
+    summary: 'Operator ergonomics and field of view for an excavator cabin.',
     points: [
       'Ergonomic assessment in Creo Manikin for reach zones and control layout',
-      'Visibility analysis: masking, blind-spot reduction, mirror and camera placement',
+      'Field-of-view analysis with reference to ISO 5006: masking, blind-spot reduction, mirror and camera placement',
       'Validation with operators and product management',
     ],
-    tags: ['ISO 5006', 'Ergonomic simulation', 'Creo'],
+    tags: ['Ergonomic simulation', 'Field of view', 'Creo'],
     image: { src: img('cabin-1.jpg'), alt: 'Operator reach-zone ergonomic study inside an excavator cabin' },
   },
   {

@@ -1,64 +1,27 @@
-# Hruturaj Vartak - Mechanical Design Portfolio
+# Hruturaj (Raj) Vartak: Engineering Portfolio
 
-A comprehensive portfolio showcasing mechanical engineering expertise, structural design projects, and leadership achievements in heavy machinery and construction equipment.
+Source for https://hruturajvartak.github.io/portfolio/
 
-## 🏗️ About
+## About
 
-This portfolio demonstrates 15+ years of experience in mechanical design, structural analysis, and engineering leadership. It features real-world projects including excavator frame designs, ergonomic studies, topology optimization, and IoT-enabled digital twin systems.
+16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems, at Zoomlion Heavy Industries North America, John Deere Harvester Works, CNH Industrial, AGCO and Facade India Testing. At Zoomlion, led a 12-person team of engineers, designers and an FEA analyst across the US and China, responsible for structural development of excavators and compact equipment.
 
-## 🚀 Case Studies
+## Site sections
 
-The site presents three in-depth case studies (content in `src/data/caseStudies.ts`):
+Hero, professional profile, professional experience, featured engineering case studies, engineering leadership, additional technical projects, technical and leadership competencies, patents, education and certifications, and contact.
 
-1. **Structural Optimization of a 15.5-Ton Reduced Tail-Swing Excavator:** 12% lower frame weight, 25% lower overall peak stress.
-2. **Structural Development and Validation of a 3.5-Ton Zero Tail-Swing Excavator:** about 92% FEA-to-test correlation, 1,000+ durability test cycles, 40% fewer subsystem failures.
-3. **Loading Auger Failure:** a manufacturing-focused root-cause fix that reduced field failures 61%.
+## Case studies
 
-## 🎯 Core Competencies
+Content lives in `src/data/caseStudies.ts`.
 
-- **Full Lifecycle Design**: Concept to launch (CAD, prototyping, testing, documentation)
-- **Advanced CAD Tools**: Creo, SolidWorks, NX
-- **Structural Analysis**: FEA, topology optimization, material selection
-- **Standards & Compliance**: ISO 5006, ISO 3471, ISO 3449, ISO 10262, ISO 12117-2
-- **Leadership**: Managing 12+ engineer teams across continents
-- **Innovation**: 2 patents granted, digital twin implementation
+1. **Structural optimization of a 15.5-tonne reduced tail-swing excavator:** modular three-section frame architecture; 12% lower frame weight and 25% lower overall peak stress in analysis. Commercial field launch had not occurred before departure.
+2. **Loading auger failure (John Deere):** investigation of 63 failed augers; weld penetration deficiencies identified; corrective actions resulted in a 61% reduction in failures.
+3. **Structural development and validation of a 3.5-tonne zero tail-swing excavator:** about 92% agreement between FEA and measured strain on one prototype, 1,000+ durability test cycles, and about 40% fewer subsystem failures after corrective actions.
 
-## 🏆 Proven Results
+## Patents
 
-- **15+ years** structural design & FEA expertise
-- **15% weight savings** via topology optimization
-- **92% prediction accuracy** for structural fatigue/failures
-- **30% reduction** in downtime through IoT monitoring
-- **6 weeks → 2 weeks** prototyping lead time reduction
-- **15% higher** operator satisfaction scores
-
-## 🛠️ Technical Skills
-
-### CAD & Design
-- Creo, SolidWorks, NX
-- 3D modeling and assembly design
-- Sheet metal design and manufacturing
-- Casting and fabrication design
-
-### Analysis & Simulation
-- Finite Element Analysis (FEA)
-- Static, modal, and fatigue analysis
-- Topology optimization
-- Material selection and testing
-
-### Emerging Technologies
-- IoT sensor integration
-- Digital twin development
-- Predictive maintenance systems
-- Additive manufacturing
-
-## 📱 Portfolio Features
-
-- **Responsive Design**: Optimized for all devices
-- **Modern UI/UX**: Clean, professional interface
-- **Dark Mode Support**: Automatic and manual theme switching
-- **Accessibility**: WCAG compliant with focus states and reduced motion support
-- **Print Optimized**: Professional printing layouts
+- US11603643B2: Combination Tie Down Lug and Step Riser
+- US11886218B2: One-Handed Joystick for Cranes
 
 ## 🚀 Getting Started
 
@@ -103,44 +66,14 @@ To enable the contact form in production, add `VITE_SUPABASE_URL` and
 └── .github/workflows/      # GitHub Pages deploy
 ```
 
-## 🎨 Design System
+## Design system
 
-The portfolio uses a modern design system with:
-- **Color Palette**: Professional engineering theme with steel blues and copper accents
-- **Typography**: Clean, readable fonts optimized for technical content
-- **Spacing**: Consistent spacing system using CSS custom properties
-- **Responsive**: Mobile-first approach with breakpoints at 480px, 768px, and 1024px
-- **Accessibility**: High contrast ratios and focus indicators
+- **Typography:** Inter (primary), Manrope (metrics), IBM Plex Mono (technical text)
+- **Palette:** pale sage background, deep forest ink, forest-green accent, chartreuse highlights
+- **Responsive:** single-column layouts below 860px; checked at desktop, tablet and phone widths
 
-## 📱 Responsive Breakpoints
+## License
 
-- **Mobile**: < 480px
-- **Tablet**: 480px - 768px
-- **Desktop**: 768px - 1024px
-- **Large Desktop**: > 1024px
+Content and images © Hruturaj Vartak. Proprietary employer information has been omitted.
 
-## 🌙 Theme Support
-
-- **Light Mode**: Default professional theme
-- **Dark Mode**: Automatic system preference detection
-- **Manual Toggle**: Data attribute switching support
-
-## 📄 Print Styles
-
-Optimized for professional printing with:
-- Clean backgrounds
-- Proper page breaks
-- Optimized typography
-- Removed shadows and animations
-
-
-## 📜 License
-
-This project is for portfolio purposes. All content and designs are original work.
-
-## 🙏 Acknowledgments
-
-Special thanks to the engineering teams and leaders who provided testimonials and supported the projects featured in this portfolio.
-
-
-*Last updated: January 2025*
+*Last updated: November 2026*

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { caseStudies, caseStudiesLead, type Block, type CaseStudy, type Section } from '../data/caseStudies'
+import { caseStudies, caseStudiesLead, caseStudiesNote, type Block, type CaseStudy, type Section } from '../data/caseStudies'
 import SectionHead from './SectionHead'
 import { ArrowRight } from './icons'
 
@@ -57,6 +57,7 @@ function BlockView({ block }: { block: Block }) {
               <a href={f.src} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${f.alt}`}>
                 <img src={f.src} alt={f.alt} loading="lazy" />
               </a>
+              {f.caption && <figcaption>{f.caption}</figcaption>}
             </figure>
           ))}
         </div>
@@ -158,6 +159,7 @@ export default function CaseStudies() {
           title={<>Featured engineering <em>case studies</em></>}
           lead={caseStudiesLead}
         />
+        <p className="cases__note">{caseStudiesNote}</p>
         <div className="cases">
           {ordered.map((s, i) => (
             <CaseStudyCard key={s.id} study={s} index={i} />
