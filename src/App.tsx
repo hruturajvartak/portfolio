@@ -2,12 +2,14 @@ import { useState } from 'react'
 import ScrollProgress from './components/ScrollProgress'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
-import StatsStrip from './components/StatsStrip'
-import About from './components/About'
+import Profile from './components/Profile'
 import Experience from './components/Experience'
 import CaseStudies from './components/CaseStudies'
+import Leadership from './components/Leadership'
+import Projects from './components/Projects'
+import Competencies from './components/Competencies'
 import Patents from './components/Patents'
-import Skills from './components/Skills'
+import Education from './components/Education'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
 import BackToTop from './components/BackToTop'
@@ -24,12 +26,14 @@ export default function App() {
       <Navbar onContactClick={openContact} />
       <Hero onContactClick={openContact} />
       <main>
-        <StatsStrip />
-        <CaseStudies />
-        <About />
+        <Profile />
         <Experience />
+        <CaseStudies />
+        <Leadership />
+        <Projects />
+        <Competencies />
         <Patents />
-        <Skills />
+        <Education />
         <Contact onContactClick={openContact} />
       </main>
       <Footer />

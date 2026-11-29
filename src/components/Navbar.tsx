@@ -8,11 +8,11 @@ interface NavbarProps {
 }
 
 const navLinks = [
-  { label: 'Case studies', id: 'case-studies' },
-  { label: 'About', id: 'about' },
+  { label: 'About', id: 'profile' },
   { label: 'Experience', id: 'experience' },
-  { label: 'Patents', id: 'patents' },
-  { label: 'Skills', id: 'skills' },
+  { label: 'Case studies', id: 'case-studies' },
+  { label: 'Leadership', id: 'leadership' },
+  { label: 'Innovation', id: 'innovation' },
 ]
 
 const sectionIds = navLinks.map((l) => l.id)
