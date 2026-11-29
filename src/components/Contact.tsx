@@ -17,7 +17,7 @@ export default function Contact({ onContactClick }: ContactProps) {
         </div>
         <div>
           <p className="contact__text">
-            Open to conversations about engineering leadership, structural and hydraulic design, and
+            Open to conversations about engineering leadership, structural design, mechanical-hydraulic integration and
             product development for heavy equipment.
           </p>
           <button className="btn btn--primary" onClick={onContactClick}>

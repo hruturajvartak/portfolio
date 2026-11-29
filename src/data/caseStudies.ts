@@ -6,7 +6,7 @@ export type Block =
   | { type: 'defs'; items: { term: string; text: string }[] }
   | { type: 'formula'; text: string }
   | { type: 'table'; head: [string, string]; rows: [string, string][] }
-  | { type: 'figures'; items: { src: string; alt: string }[] }
+  | { type: 'figures'; items: { src: string; alt: string; caption?: string }[] }
 
 export type Section = { heading: string; blocks: Block[] }
 
@@ -26,10 +26,13 @@ export type CaseStudy = {
 export const caseStudiesLead =
   'Three projects spanning structural architecture, product development, physical validation and field reliability.'
 
+export const caseStudiesNote =
+  'Case studies are based on actual professional experience. Selected visuals have been edited for personnel privacy or recreated for technical illustration. Proprietary information has been omitted.'
+
 export const caseStudies: CaseStudy[] = [
   {
     id: 'reduced-tail-swing-excavator',
-    title: 'Structural Optimization of a 15.5-Ton Reduced Tail-Swing Excavator',
+    title: 'Structural Optimization of a 15.5-Tonne Reduced Tail-Swing Excavator',
     tags: [
       'Structural architecture',
       'Product development',
@@ -38,8 +41,8 @@ export const caseStudies: CaseStudy[] = [
       'Design for manufacturing',
     ],
     highlights: [
-      { value: '12%', label: 'lower frame weight' },
-      { value: '25%', label: 'lower overall peak stress' },
+      { value: '12%', label: 'lower frame weight, in analysis' },
+      { value: '25%', label: 'lower overall peak stress, in FEA' },
     ],
     intro: {
       heading: 'The challenge',
@@ -50,7 +53,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           type: 'p',
-          text: 'During my tenure as Engineering Manager at Zoomlion North America, I led structural development of a 15.5-ton reduced tail-swing excavator intended for roadway construction, urban infrastructure and confined job sites in North America.',
+          text: 'As Engineering Manager at Zoomlion North America, I led structural development of a 15.5-tonne reduced tail-swing excavator for roadway construction, urban infrastructure and confined job sites in North America. To meet market demand, the rear overhang was reduced from approximately 40 inches to 8 inches.',
         },
         {
           type: 'p',
@@ -111,7 +114,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             type: 'p',
-            text: 'As engineering manager, I guided architectural decisions, challenged analysis assumptions, reviewed structural trade-offs and ensured compatibility with machine-level requirements. The objective was a structurally efficient, manufacturable frame, not merely acceptable stress values.',
+            text: 'As engineering manager, I approved a modular three-section frame architecture with potential reuse across 13–17-tonne classes. I guided architectural decisions, challenged analysis assumptions, reviewed structural trade-offs and checked compatibility with machine-level requirements. Individual component design and analysis were done by engineers on the team.',
           },
         ],
       },
@@ -123,7 +126,7 @@ export const caseStudies: CaseStudy[] = [
             items: [
               {
                 src: img('case-studies/rts-frame-baseline.webp'),
-                alt: 'Baseline upper frame of the 15.5-ton reduced tail-swing excavator, previous design iteration',
+                alt: 'Baseline upper frame of the 15.5-tonne reduced tail-swing excavator, previous design iteration',
               },
               {
                 src: img('reduced-tail-swing-2.png'),
@@ -138,7 +141,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: 'table',
-            head: ['Engineering metric', 'Result'],
+            head: ['Engineering metric (analysis)', 'Result'],
             rows: [
               ['Upper-frame weight', '12% reduction'],
               ['Overall peak stress', '25% reduction'],
@@ -149,7 +152,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             type: 'p',
-            text: 'The optimized design achieved lower structural mass and improved stress distribution while satisfying the evaluated structural safety-factor, buckling and fatigue requirements. The project had not reached commercial field launch before my departure.',
+            text: 'These are analysis results. In analysis, the optimized design reduced structural mass and improved stress distribution while meeting the evaluated safety-factor, buckling and fatigue requirements. The 25% figure is the overall peak stress; the counterweight mounting reduction is a separate, local result. The project had not reached commercial field launch before my departure, so there are no field reliability or production results to report.',
           },
         ],
       },
@@ -159,7 +162,7 @@ export const caseStudies: CaseStudy[] = [
   },
   {
     id: 'zero-tail-swing-excavator',
-    title: 'Structural Development and Validation of a 3.5-Ton Zero Tail-Swing Excavator',
+    title: 'Structural Development and Validation of a 3.5-Tonne Zero Tail-Swing Excavator',
     tags: [
       'Structural engineering',
       'Product development',
@@ -168,7 +171,7 @@ export const caseStudies: CaseStudy[] = [
       'Subsystem integration',
     ],
     highlights: [
-      { value: '~92%', label: 'FEA-to-test correlation' },
+      { value: '~92%', label: 'agreement between FEA and measured strain on one prototype' },
       { value: '1,000+', label: 'durability test cycles' },
       { value: '40%', label: 'reduction in subsystem failures' },
     ],
@@ -177,11 +180,11 @@ export const caseStudies: CaseStudy[] = [
       blocks: [
         {
           type: 'p',
-          text: 'A compact excavator may weigh only 3.5 metric tons, but its structural components must withstand demanding digging forces, repetitive impact loads, off-axis loading and lifting operations within a constrained machine architecture.',
+          text: 'A compact excavator may weigh only 3.5 tonnes, but its structural components must withstand demanding digging forces, repetitive impact loads, off-axis loading and lifting operations within a constrained machine architecture.',
         },
         {
           type: 'p',
-          text: 'At Zoomlion North America, I was responsible for structural development and validation of front work equipment on a 3.5-ton zero tail-swing platform, taking the boom design from concept through engineering release.',
+          text: 'At Zoomlion North America, I was responsible for structural development and validation of front work equipment on a 3.5-tonne zero tail-swing platform, taking the boom design from concept through engineering release.',
         },
         {
           type: 'p',
@@ -284,7 +287,8 @@ export const caseStudies: CaseStudy[] = [
             items: [
               {
                 src: img('case-studies/mini-lift-test.webp'),
-                alt: 'Instrumented 3.5-ton excavator lifting a concrete block during a lift capacity test, with surveying unit, roof-mounted data acquisition enclosure and sensor routing labeled',
+                alt: 'Instrumented 3.5-tonne excavator lifting a concrete block during a lift capacity test, with surveying unit, roof-mounted data acquisition enclosure and sensor routing labeled',
+                caption: 'Prototype field testing. Personnel imagery edited for privacy.',
               },
             ],
           },
@@ -309,7 +313,8 @@ export const caseStudies: CaseStudy[] = [
             items: [
               {
                 src: img('case-studies/mini-slope-test.webp'),
-                alt: 'Instrumented 3.5-ton excavator on a side slope during a stability test, with sensor and cable routing, canopy cable looms and data acquisition enclosure labeled',
+                alt: 'Instrumented 3.5-tonne excavator on a side slope during a stability test, with sensor and cable routing, canopy cable looms and data acquisition enclosure labeled',
+                caption: 'Prototype field testing. Personnel imagery edited for privacy.',
               },
             ],
           },
@@ -322,7 +327,7 @@ export const caseStudies: CaseStudy[] = [
             type: 'table',
             head: ['Engineering metric', 'Result'],
             rows: [
-              ['FEA-to-measured strain correlation', 'Approximately 92%'],
+              ['FEA-to-measured strain agreement (one prototype)', 'Approximately 92%'],
               ['Structural durability test cycles', '1,000+'],
               ['Subsystem failures', '40% reduction'],
               ['Structural cracking during qualification', 'Zero observed'],
@@ -350,7 +355,7 @@ export const caseStudies: CaseStudy[] = [
       'Supplier quality',
     ],
     highlights: [
-      { value: '61%', label: 'reduction in field failures' },
+      { value: '61%', label: 'reduction in loading auger failures' },
       { value: '63', label: 'failed augers investigated' },
       { value: 'Process', label: 'manufacturing-focused corrective action' },
     ],
@@ -363,7 +368,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           type: 'p',
-          text: "During my assignment supporting John Deere's agricultural equipment engineering operations, I worked on a recurring structural failure affecting the loading auger within the Harvest Module.",
+          text: 'At John Deere, I investigated a recurring structural failure of the loading auger within the Harvest Module.',
         },
         {
           type: 'p',
@@ -392,15 +397,6 @@ export const caseStudies: CaseStudy[] = [
             type: 'p',
             text: 'Rather than immediately pursuing thicker sections, larger welds or revised geometry, we focused on establishing the physical failure mechanism through field-failure data, 3L5Y root-cause analysis, metallurgical examination and production-line bench testing.',
           },
-          {
-            type: 'figures',
-            items: [
-              {
-                src: img('case-studies/auger-weld-failure.webp'),
-                alt: 'Six-panel explainer of the loading auger failure: product function, auger design, field failure at the weld toe, failure analysis, root cause of incomplete weld penetration, and corrective action with a 61% reduction in failures',
-              },
-            ],
-          },
         ],
       },
       {
@@ -417,15 +413,6 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'p',
             text: 'Production-line bench testing without grain reproduced the failure mechanism, providing further evidence that the manufacturing process was a critical contributor. The investigation shifted our focus from modifying geometry to improving welded-joint integrity and consistency.',
-          },
-          {
-            type: 'figures',
-            items: [
-              {
-                src: img('case-studies/auger-weld-section.webp'),
-                alt: 'Sectioned flight-to-shaft weld with an inset showing incomplete weld penetration',
-              },
-            ],
           },
         ],
       },
@@ -455,7 +442,8 @@ export const caseStudies: CaseStudy[] = [
             items: [
               {
                 src: img('case-studies/auger-build-inspection.webp'),
-                alt: 'Engineer inspecting a welded auger on a shop-floor bench, with an inset labeling the flighting, stitch weld and tube',
+                alt: 'Raj Vartak inspecting a loading auger on a shop-floor bench, with an inset labeling the flighting, stitch weld and tube',
+                caption: 'Inspecting a failed loading auger during the root-cause investigation at John Deere.',
               },
             ],
           },
@@ -467,11 +455,11 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'table',
             head: ['Engineering metric', 'Result'],
-            rows: [['Field failures following corrective action', '61% reduction']],
+            rows: [['Loading auger failures following corrective action', '61% reduction']],
           },
           {
             type: 'p',
-            text: 'The manufacturing-focused solution addressed the identified root cause while avoiding unnecessary structural redesign. The investigation reinforced evidence-based engineering decisions and collaboration between product engineering, manufacturing and supplier quality.',
+            text: 'I identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures. The fix addressed the manufacturing process and avoided an unnecessary structural redesign.',
           },
         ],
       },
