@@ -34,7 +34,7 @@ export default function Competencies() {
             <h3 className="skills__h">Standards and compliance</h3>
             <div className="chip-list">
               {standards.map((s) => (
-                <span key={s} className="chip">
+                <span key={s} className="chip chip--tech">
                   {s}
                 </span>
               ))}
