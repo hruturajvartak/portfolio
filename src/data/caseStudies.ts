@@ -153,20 +153,6 @@ export const caseStudies: CaseStudy[] = [
           },
         ],
       },
-      {
-        heading: 'What I would do differently today',
-        blocks: [
-          {
-            type: 'ul',
-            items: [
-              'Introduce parametric plate-thickness and geometry optimization earlier.',
-              'Use measured operating-load histories to establish representative fatigue spectra.',
-              'Evaluate sensitivity to weld geometry, manufacturing tolerances and structural imperfections.',
-              'Integrate manufacturing variability earlier and automate design iterations and verification.',
-            ],
-          },
-        ],
-      },
     ],
     takeaway:
       'Structural optimization is not about removing as much material as possible or reinforcing every region with elevated stress. It is about placing material where it contributes most effectively to stiffness, strength and durability. Structural performance, machine architecture, manufacturing capability and product requirements must be evaluated together.',
@@ -349,21 +335,6 @@ export const caseStudies: CaseStudy[] = [
           },
         ],
       },
-      {
-        heading: 'What I would do differently today',
-        blocks: [
-          {
-            type: 'ul',
-            items: [
-              'Incorporate dedicated sensor mounting provisions, harness clamps and service-loop geometry during initial CAD development.',
-              'Plan virtual strain gauges and physical instrumentation earlier.',
-              'Automate synchronization of simulation and test data.',
-              'Use measured operating-load histories for representative fatigue spectra.',
-              'Consider manufacturing variability and weld residual stresses earlier in simulation planning.',
-            ],
-          },
-        ],
-      },
     ],
     takeaway:
       'Structural validation is a continuous feedback mechanism connecting engineering assumptions, numerical analysis, manufacturing execution and actual machine behavior. The value of FEA is not a visually convincing stress contour; it is a predictive engineering model that supports reliable design decisions.',
@@ -501,21 +472,6 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'p',
             text: 'The manufacturing-focused solution addressed the identified root cause while avoiding unnecessary structural redesign. The investigation reinforced evidence-based engineering decisions and collaboration between product engineering, manufacturing and supplier quality.',
-          },
-        ],
-      },
-      {
-        heading: 'What I would do differently today',
-        blocks: [
-          {
-            type: 'ul',
-            items: [
-              'Introduce quantitative weld-penetration acceptance criteria.',
-              'Use metallurgical cut-and-etch verification during process qualification.',
-              'Introduce early cyclic torsional durability screening.',
-              'Periodically verify critical welding-process parameters.',
-              'Strengthen linkage between DFMEA, PFMEA and production control plans.',
-            ],
           },
         ],
       },
