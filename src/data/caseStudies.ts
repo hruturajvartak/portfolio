@@ -6,7 +6,7 @@ export type Block =
   | { type: 'defs'; items: { term: string; text: string }[] }
   | { type: 'formula'; text: string }
   | { type: 'table'; head: [string, string]; rows: [string, string][] }
-  | { type: 'figures'; items: { src: string; alt: string; caption: string }[] }
+  | { type: 'figures'; items: { src: string; alt: string }[] }
 
 export type Section = { heading: string; blocks: Block[] }
 
@@ -124,12 +124,10 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/rts-frame-baseline.webp'),
                 alt: 'Baseline upper frame of the 15.5-ton reduced tail-swing excavator, previous design iteration',
-                caption: 'Baseline frame geometry; supplied CAD-style illustration.',
               },
               {
                 src: img('reduced-tail-swing-2.png'),
                 alt: 'Von Mises stress results for the upper frame, with the counterweight mounting plate increased to 25 mm',
-                caption: 'Von Mises stress results after the counterweight mounting revision.',
               },
             ],
           },
@@ -301,7 +299,6 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/mini-lift-test.webp'),
                 alt: 'Instrumented 3.5-ton excavator lifting a concrete block during a lift capacity test, with surveying unit, roof-mounted data acquisition enclosure and sensor routing labeled',
-                caption: 'Illustrative lift-test setup and instrumentation; dimensions shown are illustrative, not certified test measurements.',
               },
             ],
           },
@@ -327,7 +324,6 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/mini-slope-test.webp'),
                 alt: 'Instrumented 3.5-ton excavator on a side slope during a stability test, with sensor and cable routing, canopy cable looms and data acquisition enclosure labeled',
-                caption: 'Illustrative slope-test and instrumentation setup. The ISO 53.100 clause reference shown in the image is not verified.',
               },
             ],
           },
@@ -431,7 +427,6 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/auger-weld-failure.webp'),
                 alt: 'Six-panel explainer of the loading auger failure: product function, auger design, field failure at the weld toe, failure analysis, root cause of incomplete weld penetration, and corrective action with a 61% reduction in failures',
-                caption: 'AI-generated explanation of flight-to-shaft weld failure; not original failure photographs.',
               },
             ],
           },
@@ -458,7 +453,6 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/auger-weld-section.webp'),
                 alt: 'Sectioned flight-to-shaft weld with an inset showing incomplete weld penetration',
-                caption: 'Supplied illustrative weld section; not verified metallography or magnification.',
               },
             ],
           },
@@ -491,7 +485,6 @@ export const caseStudies: CaseStudy[] = [
               {
                 src: img('case-studies/auger-build-inspection.webp'),
                 alt: 'Engineer inspecting a welded auger on a shop-floor bench, with an inset labeling the flighting, stitch weld and tube',
-                caption: 'AI-generated reconstruction of build inspection; auger geometry is illustrative.',
               },
             ],
           },

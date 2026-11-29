@@ -1078,10 +1078,6 @@ button {
   cursor: zoom-in;
 }
 
-.case__figures figcaption {
-  font-size: var(--text-sm);
-  color: var(--muted);
-}
 
 .case__takeaway {
   margin-top: var(--space-10);

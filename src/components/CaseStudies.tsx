@@ -57,7 +57,6 @@ function BlockView({ block }: { block: Block }) {
               <a href={f.src} target="_blank" rel="noopener noreferrer" aria-label={`Open full-size image: ${f.alt}`}>
                 <img src={f.src} alt={f.alt} loading="lazy" />
               </a>
-              <figcaption>{f.caption}</figcaption>
             </figure>
           ))}
         </div>
