@@ -1,5 +1,5 @@
 import { Fragment } from 'react'
-import { experience, experienceIntro, type Role } from '../data/content'
+import { experience, type Role } from '../data/content'
 import SectionHead from './SectionHead'
 import Reveal from './Reveal'
 import { ArrowRight } from './icons'
@@ -56,18 +56,9 @@ function RoleView({ role, showDates }: { role: Role; showDates: boolean }) {
 
 export default function Experience() {
   return (
-    <section id="experience" className="section section--alt">
+    <section id="experience" className="section">
       <div className="container">
         <SectionHead eyebrow="Experience" title={<>Professional <em>experience</em></>} />
-
-        <Reveal className="exp-intro">
-          <h3 className="exp-intro__heading">{experienceIntro.heading}</h3>
-          <div className="exp-intro__body">
-            {experienceIntro.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
-          </div>
-        </Reveal>
 
         <div className="timeline">
           {experience.map((job) => {

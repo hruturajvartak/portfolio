@@ -143,17 +143,23 @@ function CaseStudyCard({ study, index }: { study: CaseStudy; index: number }) {
   )
 }
 
+// Display order: architecture and leadership, field reliability, validation
+const order = ['reduced-tail-swing-excavator', 'loading-auger-failure', 'zero-tail-swing-excavator']
+const ordered = order
+  .map((id) => caseStudies.find((c) => c.id === id))
+  .filter((c): c is CaseStudy => Boolean(c))
+
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="section">
+    <section id="case-studies" className="section section--alt">
       <div className="container">
         <SectionHead
           eyebrow="Case studies"
-          title={<>Selected <em>case studies</em></>}
+          title={<>Featured engineering <em>case studies</em></>}
           lead={caseStudiesLead}
         />
         <div className="cases">
-          {caseStudies.map((s, i) => (
+          {ordered.map((s, i) => (
             <CaseStudyCard key={s.id} study={s} index={i} />
           ))}
         </div>

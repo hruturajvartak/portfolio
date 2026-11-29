@@ -4,7 +4,8 @@ export const profile = {
   name: 'Hruturaj (Raj) Vartak',
   fullName: 'Hruturaj Vartak',
   shortName: 'Raj Vartak',
-  title: 'Mechanical Engineering Leader',
+  title: 'Engineering & Product Development Leader',
+  specializations: ['Structural Engineering', 'Product Architecture', 'Global Team Leadership'],
   tagline:
     'Mechanical Engineering Leader with 16+ years leading structural and fluid systems engineering across Zoomlion Heavy Industries, John Deere Harvester Works, CNH Industrial, and AGCO.',
   summary:
@@ -12,8 +13,15 @@ export const profile = {
   email: 'hruturaj.vartak@gmail.com',
   linkedin: 'https://www.linkedin.com/in/hruturajvartak/',
   photo: img('profile.jpg'),
-  focus: 'Structural & fluid systems · Heavy equipment',
 }
+
+/** Career impact metrics, shown in the hero. */
+export const heroMetrics = [
+  { value: '16+', label: 'years of engineering experience' },
+  { value: '12', label: 'person global engineering team, US and China' },
+  { value: '3', label: 'product launches, about 10–15% ahead of schedule' },
+  { value: '9 → 6', label: 'month development cycle on one excavator program' },
+]
 
 export const companies = ['Zoomlion', 'John Deere', 'CNH Industrial', 'AGCO']
 
@@ -30,12 +38,6 @@ export const standards = [
 ]
 
 
-export const stats = [
-  { value: '16+', label: 'Years Experience' },
-  { value: '3', label: 'Product Launches (10-15% ahead of schedule)' },
-  { value: '92%', label: 'FEA-to-Test Correlation Accuracy' },
-  { value: '40%', label: 'Reduction in Subsystem Failures' },
-]
 
 export type Role = {
   title: string
@@ -47,7 +49,7 @@ export type Role = {
 }
 export type Job = { company: string; location: string; dates: string; roles: Role[] }
 
-export const experienceIntro = {
+export const professionalProfile = {
   heading: 'Engineering leadership grounded in product development',
   paragraphs: [
     'My career spans 16+ years of engineering and product development across heavy mobile equipment, agricultural machinery and engineered structural systems. I progressed from component design and manufacturing support to leading international engineering teams responsible for structural development, product validation and production readiness.',
@@ -181,25 +183,143 @@ export const patents = [
   },
 ]
 
-export const skills = {
-  core: [
-    'Welded and fabricated steel structures and frames',
-    'Load-sense hydraulic and electro-hydraulic fluid systems',
-    'FEA in ANSYS and Abaqus, with correlations within 92% of physical test results',
-    'DFMEA / DVP&R',
-    '1000+ cycle durability validation',
-    'Pressure equipment certification: CE marking (EN 280), ANSI, CSA, ISO',
-    'APQP / PPAP and supplier qualification',
-    'Digital twin implementation (sensors, edge computing, cloud, ML)',
-  ],
-  software: ['Creo', 'SolidWorks', 'NX', 'AutoCAD', 'Teamcenter', 'Windchill'],
-  education: [
-    { degree: 'B.E., Mechanical Engineering', school: 'University of Mumbai' },
-    { degree: 'Masters in Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
-    { degree: 'MBA', school: 'Sullivan University' },
-  ],
-  certifications: [
-    { name: 'AI Strategy', org: 'MIT xPRO' },
-    { name: 'AI Product Design', org: 'MIT xPRO' },
-  ],
+export const competencies = [
+  {
+    group: 'Engineering leadership',
+    items: [
+      'Global team leadership across the US and China',
+      'Design reviews, checklists and documentation standards',
+      'Departmental budgets, tooling and capital equipment',
+      'Developing senior and lead engineers',
+    ],
+  },
+  {
+    group: 'Structural engineering',
+    items: [
+      'Welded and fabricated steel structures and frames',
+      'FEA in ANSYS and Abaqus: static, buckling, fatigue and modal',
+      'FEA-to-test strain correlation',
+      'Weld and fatigue failure investigation',
+    ],
+  },
+  {
+    group: 'Product development and systems integration',
+    items: [
+      'DFMEA and DVP&R; 1,000+ cycle durability validation',
+      'Load-sense hydraulic and electro-hydraulic fluid systems',
+      'Subsystem interface ownership and integration',
+      'DFM, DFA, APQP and PPAP supplier qualification',
+    ],
+  },
+  {
+    group: 'Digital engineering',
+    items: [
+      'Digital twin implementation: sensors, edge computing, cloud and ML',
+      'Instrumented prototype testing and data acquisition',
+      'Teamcenter administration: BOM, drawing release and change management',
+    ],
+  },
+]
+
+export const tools = ['Creo', 'SolidWorks', 'NX', 'AutoCAD', 'ANSYS', 'Abaqus', 'Teamcenter', 'Windchill']
+
+export const education = [
+  { degree: 'Masters in Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
+  { degree: 'MBA', school: 'Sullivan University' },
+  { degree: 'B.E., Mechanical Engineering', school: 'University of Mumbai' },
+]
+
+export const certifications = [
+  { name: 'AI Strategy', org: 'MIT xPRO' },
+  { name: 'AI Product Design', org: 'MIT xPRO' },
+]
+
+/** Management methodology, drawn from the Zoomlion role. */
+export const leadershipPractices = [
+  {
+    title: 'People leadership and development',
+    points: [
+      'Led a 12-person team of engineers, designers and FEA resources across the US and China.',
+      'Developed senior and lead engineers on technical and leadership tracks.',
+      'Owned the department budget for tooling, software, capital equipment and external training.',
+    ],
+  },
+  {
+    title: 'Technical governance',
+    points: [
+      'Established component-level design checklists, calculation and FEA review requirements and documentation standards.',
+      'Tracked open issues to closure with structured issue-closure practices.',
+      'Implemented ECR and ECO change management through the production release gate, with Teamcenter for drawing release and BOM structure.',
+    ],
+  },
+  {
+    title: 'Product development execution and validation',
+    points: [
+      'Translated DFMEA failure modes into DVP&R test requirements.',
+      'Ran 1,000+ cycle durability testing on instrumented prototypes.',
+      'Delivered three product launches about 10–15% ahead of schedule and cut one development cycle from nine months to six.',
+    ],
+  },
+  {
+    title: 'Cross-functional integration and continuous improvement',
+    points: [
+      'Defined subsystem interface ownership across mechanical, hydraulic, electrical and controls engineers, contributing to about 40% fewer integration issues.',
+      'Worked with manufacturing engineering and suppliers on DFM, DFA, weld and NDT specifications and fixture requirements.',
+      'Took 10% out of product cost through value analysis, value engineering and part standardization.',
+    ],
+  },
+]
+
+export type Project = {
+  title: string
+  summary: string
+  points: string[]
+  tags: string[]
+  image?: { src: string; alt: string }
 }
+
+export const additionalProjects: Project[] = [
+  {
+    title: '21-ton excavator digital twin',
+    summary: 'Durability and reliability monitoring for heavy structural systems under dynamic loads.',
+    points: [
+      'Sensor network for strain, vibration and pressure on structural components',
+      'IoT gateways for real-time monitoring and cloud data analysis',
+      'Digital twin model for anomaly detection and lifecycle prediction',
+    ],
+    tags: ['Digital twins', 'IoT integration', 'Structural monitoring'],
+    image: { src: img('digital-twin.png'), alt: 'Excavator digital twin IoT architecture: sensors, edge gateway, cloud and dashboard' },
+  },
+  {
+    title: 'Cabin ergonomics and visibility',
+    summary: 'Operator comfort, visibility and safety for an excavator cabin to ISO 5006.',
+    points: [
+      'Ergonomic assessment in Creo Manikin for reach zones and control layout',
+      'Visibility analysis: masking, blind-spot reduction, mirror and camera placement',
+      'Validation with operators and product management',
+    ],
+    tags: ['ISO 5006', 'Ergonomic simulation', 'Creo'],
+    image: { src: img('cabin-1.jpg'), alt: 'Operator reach-zone ergonomic study inside an excavator cabin' },
+  },
+  {
+    title: 'Excavator arm structural optimization',
+    summary: 'Arm (stick) design with pin geometry and contour optimized for strength and reach.',
+    points: [
+      'Boom, bucket and pin geometry defined for the required reach',
+      'Box and trapezoidal cross-sections modeled in Creo; Q345 steel selected',
+      'Tapers, gussets and reinforcements added at FEA hot spots',
+    ],
+    tags: ['FEA', 'Creo', 'Structural analysis'],
+    image: { src: img('excavator-arm.jpg'), alt: 'FEA stress contour on an excavator arm' },
+  },
+  {
+    title: 'Excavator frame topology optimization',
+    summary: 'Frame weight reduction while maintaining durability and safety.',
+    points: [
+      'Topology optimization on high-stress regions',
+      'Validated with static and fatigue FEA',
+      'Reinforced geometry implemented in production',
+    ],
+    tags: ['ANSYS', 'Topology optimization', 'Lightweight design'],
+  },
+]

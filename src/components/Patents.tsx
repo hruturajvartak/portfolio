@@ -7,7 +7,7 @@ export default function Patents() {
   return (
     <section id="patents" className="section section--alt">
       <div className="container">
-        <SectionHead eyebrow="Patents" title={<>Two granted <em>US patents</em></>} />
+        <SectionHead eyebrow="Patents & innovation" title={<>Two granted <em>US patents</em></>} />
         <div className="patents">
           {patents.map((p) => (
             <Reveal key={p.id} className="patent">

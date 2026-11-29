@@ -1,4 +1,4 @@
-import { companies, profile } from '../data/content'
+import { companies, heroMetrics, profile } from '../data/content'
 import { ArrowRight, LinkedIn } from './icons'
 
 interface HeroProps {
@@ -15,18 +15,22 @@ export default function Hero({ onContactClick }: HeroProps) {
               Hruturaj <em>(Raj)</em> Vartak
             </h1>
             <p className="hero__role">{profile.title}</p>
-            <p className="hero__tagline">{profile.summary}</p>
-            <p className="hero__status">
-              <span className="hero__status-dot" aria-hidden />
-              {profile.focus}
+            <p className="hero__specializations">
+              {profile.specializations.map((s, i) => (
+                <span key={s}>
+                  {i > 0 && <span className="hero__sep" aria-hidden>/</span>}
+                  {s}
+                </span>
+              ))}
             </p>
+            <p className="hero__tagline">{profile.summary}</p>
             <div className="hero__ctas">
-              <button className="btn btn--primary" onClick={onContactClick}>
-                Get in touch <ArrowRight />
-              </button>
-              <a className="btn btn--ghost" href="#case-studies">
-                Read case studies
+              <a className="btn btn--primary" href="#case-studies">
+                View case studies <ArrowRight />
               </a>
+              <button className="btn btn--ghost" onClick={onContactClick}>
+                Get in touch
+              </button>
               <a
                 className="btn btn--ghost"
                 href={profile.linkedin}
@@ -41,16 +45,17 @@ export default function Hero({ onContactClick }: HeroProps) {
 
           <div className="hero__photo">
             <img src={profile.photo} alt={`Portrait of ${profile.fullName}`} width={860} height={1007} />
-            <div className="hero__photo-card">
-              <strong>16+</strong>
-              <span>
-                years in heavy
-                <br />
-                equipment engineering
-              </span>
-            </div>
           </div>
         </div>
+
+        <dl className="hero__metrics">
+          {heroMetrics.map((m) => (
+            <div key={m.label} className="hero__metric">
+              <dt>{m.value}</dt>
+              <dd>{m.label}</dd>
+            </div>
+          ))}
+        </dl>
 
         <div className="companies">
           <p className="companies__label">Engineering experience at</p>
