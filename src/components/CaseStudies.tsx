@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { caseStudies, caseStudiesLead, type Block, type CaseStudy, type Section } from '../data/caseStudies'
 import SectionHead from './SectionHead'
 import { ArrowRight } from './icons'
@@ -79,6 +79,16 @@ function SectionView({ section }: { section: Section }) {
 function CaseStudyCard({ study, index }: { study: CaseStudy; index: number }) {
   const [open, setOpen] = useState(false)
   const bodyId = `${study.id}-details`
+
+  // Links like #loading-auger-failure (from the Experience section) open the study
+  useEffect(() => {
+    const openIfTargeted = () => {
+      if (window.location.hash === `#${study.id}`) setOpen(true)
+    }
+    openIfTargeted()
+    window.addEventListener('hashchange', openIfTargeted)
+    return () => window.removeEventListener('hashchange', openIfTargeted)
+  }, [study.id])
 
   return (
     <article id={study.id} className={`case ${open ? 'is-open' : ''}`}>

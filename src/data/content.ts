@@ -37,85 +37,113 @@ export const stats = [
   { value: '40%', label: 'Reduction in Subsystem Failures' },
 ]
 
-export type Role = { title: string; dates: string; bullets: string[] }
-export type Job = { company: string; location: string; roles: Role[] }
+export type Role = {
+  title: string
+  dates: string
+  paragraphs: string[]
+  outcomes?: { area: string; outcome: string }[]
+  afterOutcomes?: string[]
+  explore?: { label: string; caseId: string }[]
+}
+export type Job = { company: string; location: string; dates: string; roles: Role[] }
+
+export const experienceIntro = {
+  heading: 'Engineering leadership grounded in product development',
+  paragraphs: [
+    'My career spans 16+ years of engineering and product development across heavy mobile equipment, agricultural machinery and engineered structural systems. I progressed from component design and manufacturing support to leading international engineering teams responsible for structural development, product validation and production readiness.',
+    'My approach combines technical depth with engineering governance: understanding physical failure mechanisms, making disciplined design trade-offs, developing engineering capabilities and translating product requirements into reliable, manufacturable solutions.',
+  ],
+}
 
 export const experience: Job[] = [
   {
     company: 'Zoomlion Heavy Industries, North America',
-    location: 'Yorkville, WI, USA',
+    location: 'Yorkville, Wisconsin, USA',
+    dates: 'April 2019 – March 2025',
     roles: [
       {
         title: 'Engineering Manager, Structures',
-        dates: 'Apr 2022 – Mar 2025',
-        bullets: [
-          'Led a 12-person team of engineers, designers and FEA resources across the US and China on excavator and compact equipment programs, setting priorities and schedules and chairing design reviews from concept through validation.',
-          'Delivered 3 product launches about 10 to 15% ahead of schedule and reduced one excavator development cycle from about 9 months to 6 through earlier simulation, closer coordination and structured validation.',
-          'Set up design review practices (component checklists, calculation and FEA reviews, documentation standards), tracked open issues to closure, and implemented ECR and ECO change management through the production release gate.',
-          'Planned and ran DVP&R validation with 1,000+ cycle durability testing on instrumented prototypes, with FEA matching measured strain within about 92% on one prototype; corrective actions reduced subsystem failures about 40%.',
-          'Defined interface ownership across mechanical, hydraulic, electrical and controls engineers, contributing to about 40% fewer integration issues.',
-          'Worked with plant manufacturing engineering and suppliers on DFM, DFA, weld and NDT specification and fixture requirements, and qualified suppliers through APQP and PPAP into production.',
-          'Set up and administered Teamcenter for drawing release, engineering change notices and BOM structure.',
-          'Cut dead weight 12% and peak stress 25% on a 15.5t reduced tail swing excavator structure while holding buckling resistance and fatigue-life requirements.',
-          'Owned the department budget for tooling, software, capital equipment and external training, and took 10% out of product cost through VAVE and part standardization.',
-          'Designed structural components for a hydraulically actuated gripper attachment for excavators.',
-          'Specified, sized and packaged swing gearboxes, travel drives and pump splitter gearboxes with suppliers.',
+        dates: 'April 2022 – March 2025',
+        paragraphs: [
+          'I led a 12-person engineering team across the United States and China, responsible for structural development across excavator and compact equipment programs. My role combined technical direction, resource planning, engineering decisions and cross-functional coordination from concept development through validation and production release.',
+          'A central focus was improving how engineering work was executed. I established component-level design checklists, calculation and FEA review requirements, documentation standards and structured issue-closure practices. I also defined subsystem interface ownership across mechanical, hydraulic, electrical and controls teams to reduce integration problems earlier in development.',
+          'I worked closely with manufacturing engineering and suppliers to ensure structural designs could be fabricated, inspected and industrialized within existing production capabilities. My responsibilities also included departmental budgets, engineering software and tooling, capital equipment, external training and Teamcenter administration for BOM, drawing release and engineering change management.',
+        ],
+        outcomes: [
+          { area: 'Product delivery', outcome: 'Three product launches approximately 10–15% ahead of schedule' },
+          { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six' },
+          { area: 'Structural optimization', outcome: '12% lower frame weight and 25% lower peak stress on a 15.5-ton RTS excavator structure' },
+          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% FEA-to-measured strain agreement on one prototype' },
+          { area: 'Product integration', outcome: 'Approximately 40% fewer integration issues and 40% fewer subsystem failures following corrective actions' },
+          { area: 'Product cost', outcome: '10% reduction through value analysis, value engineering and part standardization' },
+        ],
+        afterOutcomes: [
+          'My technical involvement extended beyond structural design to hydraulic attachments, swing and travel drives, pump splitter gearboxes, subsystem packaging and supplier technical reviews.',
+        ],
+        explore: [
+          { label: 'Structural optimization of a 15.5-ton RTS excavator', caseId: 'reduced-tail-swing-excavator' },
+          { label: 'Structural development and validation of a 3.5-ton excavator', caseId: 'zero-tail-swing-excavator' },
         ],
       },
       {
         title: 'Senior Engineer',
-        dates: 'Jan 2022 – Mar 2022',
-        bullets: [
-          'Led mechanical engineering on earthmoving programs, coordinating structural, hydraulic and controls engineers through design reviews, DFMEA, prototype development and validation.',
+        dates: 'January 2022 – March 2022',
+        paragraphs: [
+          'I led mechanical engineering activities on earthmoving equipment programs, coordinating structural, hydraulic and controls engineering through design reviews, DFMEA, prototype development and validation. This role marked my transition from component-level engineering to broader technical coordination and program execution.',
         ],
       },
       {
         title: 'Mechanical Engineer II',
-        dates: 'Apr 2019 – Dec 2021',
-        bullets: [
-          'Designed structural and hydraulic subsystems, components and assemblies for mini and compact excavators, considering performance, packaging, manufacturability and cost.',
-          'Supported design reviews, validation, supplier coordination and engineering changes, and worked with manufacturing and quality teams to resolve design issues.',
+        dates: 'April 2019 – December 2021',
+        paragraphs: [
+          'I designed structural and hydraulic components and assemblies for mini and compact excavators, balancing performance, packaging, manufacturability and cost. My work extended from engineering design and analysis to prototype validation, supplier coordination and production issue resolution, building the technical foundation for my subsequent leadership responsibilities.',
         ],
       },
     ],
   },
   {
     company: 'John Deere Harvester Works',
-    location: 'East Moline, IL, USA',
+    location: 'East Moline, Illinois, USA',
+    dates: 'October 2014 – April 2019',
     roles: [
       {
         title: 'Design Engineer (Contract)',
-        dates: 'Oct 2014 – Apr 2019',
-        bullets: [
-          'Found insufficient weld root penetration as the cause of a recurring loading auger structural failure, and coordinated corrective actions with suppliers (weld penetration controls, standardized work instructions, process audits), reducing reported failures about 61%.',
-          'Led design and industrialization of injection-molded components through APQP and PPAP into volume production, with material selection and mold design reviews with tooling suppliers.',
-          'Designed and validated welded steel frames and fabricated assemblies for harvesting equipment, working with manufacturing, quality and supplier engineering.',
+        dates: 'October 2014 – April 2019',
+        paragraphs: [
+          'My work supporting agricultural equipment development focused on structural reliability, component design and industrialization. I designed and validated welded steel frames and fabricated assemblies, collaborating with manufacturing, quality and supplier engineering teams to address design and production requirements.',
+          'One of my key assignments involved investigating recurring loading auger failures. The investigation identified insufficient weld root penetration as the underlying manufacturing issue. Working with suppliers on welding controls, standardized work instructions and process audits contributed to a 61% reduction in reported failures.',
+          'I also led the design and industrialization of injection-molded components, working with tooling suppliers on material selection and mold design reviews and supporting APQP and PPAP through volume production.',
+        ],
+        explore: [
+          { label: 'Loading auger structural failure and root-cause investigation', caseId: 'loading-auger-failure' },
         ],
       },
     ],
   },
   {
     company: 'CNH Industrial',
-    location: 'Fargo, ND, USA',
+    location: 'Fargo, North Dakota, USA',
+    dates: 'October 2013 – September 2014',
     roles: [
       {
         title: 'Design Engineer (Contract)',
-        dates: 'Oct 2013 – Sep 2014',
-        bullets: [
-          'Updated mechanical designs, CAD models and drawings for agricultural equipment, and worked with manufacturing to resolve design and production issues.',
+        dates: 'October 2013 – September 2014',
+        paragraphs: [
+          'I supported agricultural equipment engineering through mechanical design updates, CAD modeling and drawing development. Working with manufacturing teams, I helped resolve design and production issues and translate engineering changes into practical manufacturing solutions.',
         ],
       },
     ],
   },
   {
     company: 'AGCO Corporation',
-    location: 'Hesston, KS, USA',
+    location: 'Hesston, Kansas, USA',
+    dates: 'March 2013 – August 2013',
     roles: [
       {
         title: 'Design Engineer (Contract)',
-        dates: 'Mar 2013 – Aug 2013',
-        bullets: [
-          'Designed stamped hoods, guards, brackets and mounting hardware, working with stamping suppliers on tooling design, blank development and manufacturability.',
+        dates: 'March 2013 – August 2013',
+        paragraphs: [
+          'I designed stamped sheet-metal hoods, guards, brackets and mounting hardware for agricultural equipment. My work involved collaboration with stamping suppliers on tooling design, blank development and manufacturability, connecting component geometry with production-process requirements.',
         ],
       },
     ],
@@ -123,12 +151,13 @@ export const experience: Job[] = [
   {
     company: 'Facade India Testing Inc.',
     location: 'Thane, Maharashtra, India',
+    dates: '2006 – 2010',
     roles: [
       {
         title: 'Design Engineer',
         dates: '2006 – 2010',
-        bullets: [
-          'Engineered formed and extruded panel assemblies, connections and anchorage for building facade systems, with submittals and mock-up and certification testing alongside fabricators.',
+        paragraphs: [
+          'I began my engineering career developing formed and extruded panel assemblies, structural connections and anchorage systems for building facades. I supported technical submittals, mock-up development and certification testing in collaboration with fabricators, establishing an early foundation in structural design, manufacturing and physical verification.',
         ],
       },
     ],
