@@ -6,37 +6,13 @@ A comprehensive portfolio showcasing mechanical engineering expertise, structura
 
 This portfolio demonstrates 15+ years of experience in mechanical design, structural analysis, and engineering leadership. It features real-world projects including excavator frame designs, ergonomic studies, topology optimization, and IoT-enabled digital twin systems.
 
-## 🚀 Featured Projects
+## 🚀 Case Studies
 
-### 1. Mini Excavator Frame: Zero Tail-Swing Design
-- **Goal**: Create robust, lightweight 3.5mT mini-excavator frame
-- **Technologies**: CAD (Creo), FEA (Simscape), Material Optimization
-- **Results**: 15% lighter frame, improved fuel efficiency & maneuverability
+The site presents three in-depth case studies (content in `src/data/caseStudies.ts`):
 
-### 2. Reduced Tail-Swing Excavator Frame
-- **Goal**: Design 15.5mT excavator frame for confined spaces
-- **Technologies**: FEA (ANSYS), CAD (Creo), Structural Optimization
-- **Results**: Enhanced maneuverability, extended service life, reduced vibration
-
-### 3. Excavator Arm Design & Structural Optimization
-- **Goal**: Optimize pin geometry and contour for strength and reach
-- **Technologies**: CAD (Creo), Structural Analysis, FEA
-- **Results**: Optimal geometry, improved dig force efficiency
-
-### 4. Ergonomic Study of Excavator Cabin
-- **Goal**: Improve operator comfort and safety per ISO 5006 standards
-- **Technologies**: CAD (Creo), Ergonomic Simulation, Human-Centered Design
-- **Results**: +15% user feedback, -10% operator fatigue incidents
-
-### 5. Topology Optimization of Excavator Frame
-- **Goal**: Reduce frame weight while maintaining durability
-- **Technologies**: ANSYS, Structural Optimization, Lightweight Design
-- **Results**: 15% weight reduction, improved fuel efficiency
-
-### 6. IoT-enabled Digital Twin for Structural Systems
-- **Goal**: Ensure durability under dynamic loads
-- **Technologies**: Structural Monitoring, IoT Integration, Predictive Maintenance
-- **Results**: 92% prediction accuracy, 30% downtime reduction
+1. **Structural Optimization of a 15.5-Ton Reduced Tail-Swing Excavator:** 12% lower frame weight, 25% lower overall peak stress.
+2. **Structural Development and Validation of a 3.5-Ton Zero Tail-Swing Excavator:** about 92% FEA-to-test correlation, 1,000+ durability test cycles, 40% fewer subsystem failures.
+3. **Loading Auger Failure:** a manufacturing-focused root-cause fix that reduced field failures 61%.
 
 ## 🎯 Core Competencies
 

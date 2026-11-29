@@ -8,9 +8,9 @@ interface NavbarProps {
 }
 
 const navLinks = [
+  { label: 'Case studies', id: 'case-studies' },
   { label: 'About', id: 'about' },
   { label: 'Experience', id: 'experience' },
-  { label: 'Projects', id: 'projects' },
   { label: 'Patents', id: 'patents' },
   { label: 'Skills', id: 'skills' },
 ]
