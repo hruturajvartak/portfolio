@@ -1,65 +1,25 @@
 import { Fragment } from 'react'
-import { experience, type Role } from '../data/content'
+import { experience, profile } from '../data/content'
 import SectionHead from './SectionHead'
 import Reveal from './Reveal'
-import { ArrowRight } from './icons'
-
-function RoleView({ role, showDates }: { role: Role; showDates: boolean }) {
-  return (
-    <div className="role">
-      <div className="role__head">
-        <h4 className="role__title">{role.title}</h4>
-        {showDates && <span className="role__dates">{role.dates}</span>}
-      </div>
-
-      <div className="role__body">
-        {role.paragraphs.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-
-        {role.outcomes && (
-          <div className="outcomes">
-            <p className="outcomes__title">Selected engineering and business outcomes</p>
-            <dl className="outcomes__list">
-              {role.outcomes.map((o) => (
-                <div key={o.area}>
-                  <dt>{o.area}</dt>
-                  <dd>{o.outcome}</dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        )}
-
-        {role.afterOutcomes?.map((p) => (
-          <p key={p}>{p}</p>
-        ))}
-
-        {role.explore && (
-          <div className="explore">
-            <span className="explore__label">Explore the engineering work</span>
-            <ul>
-              {role.explore.map((e) => (
-                <li key={e.caseId}>
-                  <a href={`#${e.caseId}`}>
-                    {e.label} <ArrowRight size={16} />
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
-      </div>
-    </div>
-  )
-}
+import { ArrowRight, ArrowUpRight } from './icons'
 
 export default function Experience() {
   return (
     <section id="experience" className="section">
       <div className="container">
-        <SectionHead eyebrow="Experience" title={<>Professional <em>experience</em></>} />
-
+        <SectionHead
+          eyebrow="Experience"
+          title={<>Career <em>timeline</em></>}
+          lead={
+            <>
+              Role-by-role detail is on{' '}
+              <a className="inline-link" href={profile.linkedin} target="_blank" rel="noopener noreferrer">
+                LinkedIn <ArrowUpRight size={15} />
+              </a>
+            </>
+          }
+        />
         <div className="timeline">
           {experience.map((job) => {
             const multi = job.roles.length > 1
@@ -82,7 +42,24 @@ export default function Experience() {
                 <div>
                   <h3 className="job__company-name">{job.company}</h3>
                   {job.roles.map((role) => (
-                    <RoleView key={role.title} role={role} showDates={multi} />
+                    <div key={role.title} className="role">
+                      <div className="role__head">
+                        <h4 className="role__title">{role.title}</h4>
+                        {multi && <span className="role__dates">{role.dates}</span>}
+                      </div>
+                      <p className="role__summary">{role.summary}</p>
+                      {role.explore && (
+                        <ul className="explore">
+                          {role.explore.map((e) => (
+                            <li key={e.caseId}>
+                              <a href={`#${e.caseId}`}>
+                                {e.label} <ArrowRight size={16} />
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
                   ))}
                 </div>
               </Reveal>

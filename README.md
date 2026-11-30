@@ -8,7 +8,7 @@ Source for https://hruturajvartak.github.io/portfolio/
 
 ## Site sections
 
-Hero, professional profile, professional experience, featured engineering case studies, engineering leadership, additional technical projects, technical and leadership competencies, patents, education and certifications, and contact.
+Hero, professional profile, featured engineering case studies, engineering leadership, career timeline, additional technical projects, skills and tools, patents, education and certifications, and contact.
 
 ## Case studies
 

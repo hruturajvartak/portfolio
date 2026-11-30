@@ -27,9 +27,9 @@ export default function App() {
       <Hero onContactClick={openContact} />
       <main>
         <Profile />
-        <Experience />
         <CaseStudies />
         <Leadership />
+        <Experience />
         <Projects />
         <Competencies />
         <Patents />
