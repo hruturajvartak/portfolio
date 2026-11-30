@@ -442,7 +442,7 @@ export const caseStudies: CaseStudy[] = [
             items: [
               {
                 src: img('case-studies/auger-build-inspection.webp'),
-                alt: 'Raj Vartak inspecting a loading auger on a shop-floor bench, with an inset labeling the flighting, stitch weld and tube',
+                alt: 'Raj Vartak inspecting a loading auger on a shop-floor bench',
                 caption: 'Inspecting a failed loading auger during the root-cause investigation at John Deere.',
               },
             ],
