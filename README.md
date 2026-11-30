@@ -4,7 +4,7 @@ Source for https://hruturajvartak.github.io/portfolio/
 
 ## About
 
-16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems, at Zoomlion Heavy Industries North America, John Deere Harvester Works, CNH Industrial, AGCO and Facade India Testing. At Zoomlion, led a 12-person team of engineers, designers and an FEA analyst across the US and China, responsible for structural development of excavators and compact equipment.
+16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems, at Zoomlion Heavy Industries North America, John Deere Harvester Works, CNH Industrial, AGCO and Facade India Testing. At Zoomlion, led a 12-person team of engineers, designers and an FEA analyst for NA operations, responsible for structural development of earthmoving equipment.
 
 ## Site sections
 
