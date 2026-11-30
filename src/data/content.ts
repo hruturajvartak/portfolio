@@ -18,7 +18,7 @@ export const heroMetrics = [
   { value: '16+', label: 'years of engineering and product development experience' },
   { value: '12', label: 'person engineering team across the US and China' },
   { value: '33%', label: 'shorter development cycle on one excavator program (9 to 6 months)' },
-  { value: '61%', label: 'reduction in loading auger failures after corrective action' },
+  { value: '61%', label: 'fewer loading auger failures, measured as fatigue life improvement' },
 ]
 
 export const companies = ['Zoomlion', 'John Deere', 'CNH Industrial', 'AGCO']
@@ -71,7 +71,7 @@ export const experience: Job[] = [
           { area: 'Product delivery', outcome: 'Three product launches approximately 10–15% ahead of schedule' },
           { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six (about 33%)' },
           { area: 'Structural optimization', outcome: '12% lower frame weight and 25% lower overall peak stress in analysis of a 15.5-tonne RTS upper frame design' },
-          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% agreement between FEA and measured strain on one prototype' },
+          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% agreement between FEA and strain measured on the prototype boom and stick' },
           { area: 'Subsystem reliability', outcome: 'Approximately 40% fewer subsystem failures following corrective actions' },
         ],
         afterOutcomes: [
@@ -108,7 +108,7 @@ export const experience: Job[] = [
         dates: 'October 2014 – April 2019',
         paragraphs: [
           'My work supporting agricultural equipment development focused on structural reliability, component design and industrialization. I designed and validated welded steel frames and fabricated assemblies, collaborating with manufacturing, quality and supplier engineering teams to address design and production requirements.',
-          'I investigated recurring loading auger failures, identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures.',
+          'I investigated recurring loading auger failures, identified weld penetration deficiencies and recommended corrective actions that reduced failures by 61%, measured as the improvement in fatigue life.',
           'I also led the design and industrialization of injection-molded components, working with tooling suppliers on material selection and mold design reviews and supporting APQP and PPAP through volume production.',
         ],
         explore: [
@@ -210,7 +210,7 @@ export const competencies = [
   {
     group: 'Digital engineering',
     items: [
-      'Digital twin concepts: sensors, edge computing, cloud and ML',
+      'Digital twin prototype: sensors, edge computing, cloud and ML',
       'Instrumented prototype testing and data acquisition',
     ],
   },
@@ -277,15 +277,15 @@ export type Project = {
 
 export const additionalProjects: Project[] = [
   {
-    title: '21-tonne excavator digital twin',
-    summary: 'Durability and reliability monitoring for heavy structural systems under dynamic loads.',
+    title: '21-tonne excavator digital twin prototype',
+    summary: 'Prototype for monitoring the durability and reliability of heavy structural systems under dynamic loads.',
     points: [
       'Sensor network for strain, vibration and pressure on structural components',
       'IoT gateways for real-time monitoring and cloud data analysis',
       'Digital twin model for anomaly detection and lifecycle prediction',
     ],
     tags: ['Digital twins', 'IoT integration', 'Structural monitoring'],
-    image: { src: img('digital-twin.png'), alt: 'Excavator digital twin IoT architecture: sensors, edge gateway, cloud and dashboard' },
+    image: { src: img('digital-twin.png'), alt: 'Excavator digital twin prototype IoT architecture: sensors, edge gateway, cloud and dashboard' },
   },
   {
     title: 'Cabin ergonomics and visibility',

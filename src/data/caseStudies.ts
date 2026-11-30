@@ -171,7 +171,7 @@ export const caseStudies: CaseStudy[] = [
       'Subsystem integration',
     ],
     highlights: [
-      { value: '~92%', label: 'agreement between FEA and measured strain on one prototype' },
+      { value: '~92%', label: 'agreement between FEA and measured strain on the prototype boom and stick' },
       { value: '1,000+', label: 'durability test cycles' },
       { value: '40%', label: 'reduction in subsystem failures' },
     ],
@@ -267,7 +267,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             type: 'p',
-            text: 'These refinements established approximately 92% agreement between FEA predictions and measured strain. Discrepancies were investigated systematically rather than resolved through arbitrary model adjustments.',
+            text: 'These refinements established approximately 92% agreement between FEA predictions and strain measured during physical validation of the prototype boom and stick. Discrepancies were investigated systematically rather than resolved through arbitrary model adjustments.',
           },
         ],
       },
@@ -327,7 +327,7 @@ export const caseStudies: CaseStudy[] = [
             type: 'table',
             head: ['Engineering metric', 'Result'],
             rows: [
-              ['FEA-to-measured strain agreement (one prototype)', 'Approximately 92%'],
+              ['FEA-to-measured strain agreement (prototype boom and stick)', 'Approximately 92%'],
               ['Structural durability test cycles', '1,000+'],
               ['Subsystem failures', '40% reduction'],
               ['Structural cracking during qualification', 'Zero observed'],
@@ -355,7 +355,7 @@ export const caseStudies: CaseStudy[] = [
       'Supplier quality',
     ],
     highlights: [
-      { value: '61%', label: 'reduction in loading auger failures' },
+      { value: '61%', label: 'fewer loading auger failures, measured as fatigue life improvement' },
       { value: '63', label: 'failed augers investigated' },
       { value: 'Process', label: 'manufacturing-focused corrective action' },
     ],
@@ -455,11 +455,11 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'table',
             head: ['Engineering metric', 'Result'],
-            rows: [['Loading auger failures following corrective action', '61% reduction']],
+            rows: [['Loading auger failures following corrective action (measured as fatigue life improvement)', '61% reduction']],
           },
           {
             type: 'p',
-            text: 'I identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures. The fix addressed the manufacturing process and avoided an unnecessary structural redesign.',
+            text: 'I identified weld penetration deficiencies and recommended corrective actions that reduced failures by 61%, measured as the improvement in fatigue life of the corrected welds. The fix addressed the manufacturing process and avoided an unnecessary structural redesign.',
           },
         ],
       },
