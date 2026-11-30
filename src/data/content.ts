@@ -195,6 +195,7 @@ export const competencies = [
       'FEA in ANSYS and Abaqus: static, buckling, fatigue and modal',
       'FEA-to-test strain correlation',
       'Weld and fatigue failure investigation',
+      'Multibody dynamics, GD&T (ASME Y14.5) and tolerance stack-up',
     ],
   },
   {
@@ -216,7 +217,7 @@ export const competencies = [
   },
 ]
 
-export const tools = ['Creo', 'SolidWorks', 'NX', 'AutoCAD', 'ANSYS', 'Abaqus', 'Teamcenter', 'Windchill']
+export const tools = ['Creo', 'SolidWorks', 'Siemens NX', 'Inventor', 'AutoCAD', 'ANSYS Workbench', 'Abaqus', 'Teamcenter', 'Windchill', 'SAP (user level)', 'MS Project', 'Python']
 
 export const education = [
   { degree: 'Masters in Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
@@ -225,8 +226,10 @@ export const education = [
 ]
 
 export const certifications = [
-  { name: 'AI Strategy', org: 'MIT xPRO' },
-  { name: 'AI Product Design', org: 'MIT xPRO' },
+  { name: 'AI Strategy and Product Innovation', org: 'MIT xPRO' },
+  { name: 'Designing AI Products', org: 'MIT xPRO' },
+  { name: 'Design of Welded Structures and Connections', org: 'Blodgett' },
+  { name: 'Principles of Leadership Excellence', org: 'MRA' },
 ]
 
 /** Management methodology, drawn from the Zoomlion role. */
@@ -235,7 +238,7 @@ export const leadershipPractices = [
     title: 'People leadership and development',
     points: [
       'Led a 12-person team of engineers, designers and an FEA analyst across the US and China.',
-      'Developed an Employee Development Program that was adopted by executive leadership and HR.',
+      'Established an Employee Development Program to identify competency gaps and build individual learning plans, later adopted by executive leadership and HR.',
       'Developed senior and lead engineers on technical and leadership tracks.',
       'Owned the department budget for tooling, software, capital equipment and external training.',
     ],
