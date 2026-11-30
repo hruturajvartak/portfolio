@@ -5,7 +5,7 @@ export const profile = {
   fullName: 'Hruturaj Vartak',
   shortName: 'Raj Vartak',
   title: 'Engineering & Product Development Leader',
-  specializations: ['Structural Engineering', 'Product Architecture', 'Global Team Leadership'],
+  specializations: ['Structural Engineering', 'Product Architecture', 'Engineering Team Leadership'],
   summary:
     '16+ years of engineering and product development experience in construction equipment and agricultural machinery, from hands-on design and failure investigation to leading structural development for excavators.',
   email: 'hruturaj.vartak@gmail.com',
@@ -16,7 +16,7 @@ export const profile = {
 /** Career impact metrics, shown in the hero. */
 export const heroMetrics = [
   { value: '16+', label: 'years of engineering and product development experience' },
-  { value: '12', label: 'person engineering team across the US and China' },
+  { value: '12', label: 'person engineering team for NA operations' },
   { value: '33%', label: 'shorter development cycle on one excavator program (9 to 6 months)' },
   { value: '61%', label: 'reduction in reported loading auger failures' },
 ]
@@ -48,8 +48,8 @@ export type Job = { company: string; location: string; dates: string; roles: Rol
 export const professionalProfile = {
   heading: 'Engineering leadership grounded in product development',
   paragraphs: [
-    'I have 16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems. My career has progressed from hands-on mechanical design and failure investigation to leading a 12-person engineering team across the US and China.',
-    'At Zoomlion, I led structural development for excavators and compact equipment, with responsibility for technical decisions, engineering execution, design validation and production readiness. My approach is to understand operating loads and failure mechanisms early, and balance structural performance, reliability, cost and manufacturability.',
+    'I have 16+ years of engineering and product development experience across construction equipment, agricultural machinery and structural systems. My career has progressed from hands-on mechanical design and failure investigation to leading a 12-person engineering team for NA operations.',
+    'At Zoomlion, I led structural development for earthmoving equipment, with responsibility for technical decisions, engineering execution, design validation and production readiness. My approach is to understand operating loads and failure mechanisms early, and balance structural performance, reliability, cost and manufacturability.',
   ],
 }
 
@@ -63,7 +63,7 @@ export const experience: Job[] = [
         title: 'Engineering Manager, Structures',
         dates: 'April 2022 – March 2025',
         paragraphs: [
-          'I led a 12-person team of engineers, designers and an FEA analyst across the United States and China, responsible for structural development on excavator and compact equipment programs. The role covered technical direction, resource planning, engineering decisions and cross-functional coordination from concept through validation and production release.',
+          'I led a 12-person team of engineers, designers and an FEA analyst for NA operations, responsible for structural development on earthmoving equipment programs. The role covered technical direction, resource planning, engineering decisions and cross-functional coordination from concept through validation and production release.',
           'I focused on how engineering work was executed. I established component-specific design checklists, documentation standards and FEA review criteria, and tracked design issues through resolution. I also defined subsystem interface ownership across mechanical, hydraulic, electrical and controls teams so integration problems surfaced earlier.',
           'I worked with manufacturing engineering and suppliers so structural designs could be fabricated, inspected and industrialized within existing production capabilities. I also managed the department budget for engineering software, tooling, capital equipment and external training, and administered Teamcenter for BOM, drawing release and engineering change management.',
         ],
@@ -182,7 +182,7 @@ export const competencies = [
   {
     group: 'Engineering leadership',
     items: [
-      'Global team leadership across the US and China',
+      'Engineering team leadership for NA operations',
       'Design reviews, checklists and documentation standards',
       'Departmental budgets, tooling and capital equipment',
       'Developing senior and lead engineers',
@@ -237,7 +237,7 @@ export const leadershipPractices = [
   {
     title: 'People leadership and development',
     points: [
-      'Led a 12-person team of engineers, designers and an FEA analyst across the US and China.',
+      'Led a 12-person team of engineers, designers and an FEA analyst for NA operations.',
       'Established an Employee Development Program to identify competency gaps and build individual learning plans, later adopted by executive leadership and HR.',
       'Developed senior and lead engineers on technical and leadership tracks.',
       'Owned the department budget for tooling, software, capital equipment and external training.',
@@ -263,7 +263,6 @@ export const leadershipPractices = [
   {
     title: 'Cross-functional integration and continuous improvement',
     points: [
-      'Coordinated engineering work across teams in the US and China.',
       'Defined subsystem interface ownership across mechanical, hydraulic, electrical and controls engineers.',
       'Worked with manufacturing engineering and suppliers on DFM, DFA, weld and NDT specifications and fixture requirements.',
     ],
