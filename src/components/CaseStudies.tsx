@@ -152,7 +152,7 @@ const ordered = order
 
 export default function CaseStudies() {
   return (
-    <section id="case-studies" className="section section--alt">
+    <section id="case-studies" className="section">
       <div className="container">
         <SectionHead
           eyebrow="Case studies"

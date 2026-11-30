@@ -4,7 +4,7 @@ import Reveal from './Reveal'
 
 export default function Leadership() {
   return (
-    <section id="leadership" className="section">
+    <section id="leadership" className="section section--alt">
       <div className="container">
         <SectionHead
           eyebrow="Leadership"
