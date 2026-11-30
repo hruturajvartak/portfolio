@@ -14,7 +14,7 @@ Hero, professional profile, professional experience, featured engineering case s
 
 Content lives in `src/data/caseStudies.ts`.
 
-1. **Structural optimization of a 15.5-tonne reduced tail-swing excavator:** modular three-section frame architecture; 12% lower structural weight and 25% lower peak stress than the baseline design, in analysis. Commercial field launch had not occurred before departure.
+1. **Structural optimization of a 15.5-tonne reduced tail-swing excavator:** modular three-section frame architecture; 12% lower upper-frame weight and 25% lower peak stress than the baseline design, in analysis. Commercial field launch had not occurred before departure.
 2. **Loading auger failure (John Deere):** investigation of 63 augers with failures at approximately 400–800 operating hours; insufficient weld root penetration identified as the underlying manufacturing deficiency; corrective actions resulted in a 61% reduction in reported failures.
 3. **Structural development and validation of a 3.5-tonne zero tail-swing excavator:** about 92% agreement between FEA and strain measured on the prototype boom and stick, 1,000+ prototype loading cycles in structural durability evaluation, and about 40% fewer subsystem failures after corrective actions.
 

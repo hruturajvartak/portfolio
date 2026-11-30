@@ -70,7 +70,7 @@ export const experience: Job[] = [
         outcomes: [
           { area: 'Product delivery', outcome: 'Three product launches approximately 10–15% ahead of schedule' },
           { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six (about 33%)' },
-          { area: 'Structural optimization', outcome: '12% lower structural weight and 25% lower peak stress than the baseline 15.5-tonne RTS excavator structural design, in analysis' },
+          { area: 'Structural optimization', outcome: '12% lower upper-frame weight and 25% lower peak stress than the baseline 15.5-tonne RTS excavator design, in analysis' },
           { area: 'Engineering validation', outcome: '1,000+ prototype loading cycles in structural durability evaluation, and approximately 92% agreement between FEA and strain measured on the prototype boom and stick' },
           { area: 'Subsystem reliability', outcome: 'Approximately 40% fewer subsystem failures following corrective actions' },
         ],
@@ -220,7 +220,7 @@ export const competencies = [
 export const tools = ['Creo', 'SolidWorks', 'Siemens NX', 'Inventor', 'AutoCAD', 'ANSYS Workbench', 'Abaqus', 'Teamcenter', 'Windchill', 'SAP (user level)', 'MS Project', 'Python']
 
 export const education = [
-  { degree: 'Masters in Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
+  { degree: 'Master of Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
   { degree: 'MBA', school: 'Sullivan University' },
   { degree: 'B.E., Mechanical Engineering', school: 'University of Mumbai' },
 ]

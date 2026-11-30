@@ -41,7 +41,7 @@ export const caseStudies: CaseStudy[] = [
       'Design for manufacturing',
     ],
     highlights: [
-      { value: '12%', label: 'lower structural weight than the baseline design, in analysis' },
+      { value: '12%', label: 'lower upper-frame weight than the baseline design, in analysis' },
       { value: '25%', label: 'lower peak stress than the baseline design, in analysis' },
     ],
     intro: {
@@ -143,7 +143,7 @@ export const caseStudies: CaseStudy[] = [
             type: 'table',
             head: ['Engineering metric (analysis)', 'Result'],
             rows: [
-              ['Structural weight vs. baseline design', '12% reduction'],
+              ['Upper-frame weight vs. baseline design', '12% reduction'],
               ['Peak stress vs. baseline design', '25% reduction'],
               ['Baseline counterweight mounting stress', '211.55 MPa'],
               ['Optimized counterweight mounting stress', '179.20–188.73 MPa'],
