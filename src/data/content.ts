@@ -18,7 +18,7 @@ export const heroMetrics = [
   { value: '16+', label: 'years of engineering and product development experience' },
   { value: '12', label: 'person engineering team across the US and China' },
   { value: '33%', label: 'shorter development cycle on one excavator program (9 to 6 months)' },
-  { value: '61%', label: 'reduction in loading auger failures after corrective action' },
+  { value: '61%', label: 'reduction in reported loading auger failures' },
 ]
 
 export const companies = ['Zoomlion', 'John Deere', 'CNH Industrial', 'AGCO']
@@ -70,8 +70,8 @@ export const experience: Job[] = [
         outcomes: [
           { area: 'Product delivery', outcome: 'Three product launches approximately 10–15% ahead of schedule' },
           { area: 'Development efficiency', outcome: 'Reduced one excavator development cycle from nine months to six (about 33%)' },
-          { area: 'Structural optimization', outcome: '12% lower frame weight and 25% lower overall peak stress in analysis of a 15.5-tonne RTS upper frame design' },
-          { area: 'Engineering validation', outcome: '1,000+ durability test cycles and approximately 92% agreement between FEA and measured strain on one prototype' },
+          { area: 'Structural optimization', outcome: '12% lower upper-frame weight and 25% lower peak stress than the baseline 15.5-tonne RTS excavator design, in analysis' },
+          { area: 'Engineering validation', outcome: '1,000+ prototype loading cycles in structural durability evaluation, and approximately 92% agreement between FEA and strain measured on the prototype boom and stick' },
           { area: 'Subsystem reliability', outcome: 'Approximately 40% fewer subsystem failures following corrective actions' },
         ],
         afterOutcomes: [
@@ -108,7 +108,7 @@ export const experience: Job[] = [
         dates: 'October 2014 – April 2019',
         paragraphs: [
           'My work supporting agricultural equipment development focused on structural reliability, component design and industrialization. I designed and validated welded steel frames and fabricated assemblies, collaborating with manufacturing, quality and supplier engineering teams to address design and production requirements.',
-          'I investigated recurring loading auger failures, identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures.',
+          'I investigated recurring loading auger failures across 63 augers, identified insufficient weld root penetration as the underlying manufacturing deficiency and recommended corrective actions that resulted in a 61% reduction in reported failures.',
           'I also led the design and industrialization of injection-molded components, working with tooling suppliers on material selection and mold design reviews and supporting APQP and PPAP through volume production.',
         ],
         explore: [
@@ -195,12 +195,13 @@ export const competencies = [
       'FEA in ANSYS and Abaqus: static, buckling, fatigue and modal',
       'FEA-to-test strain correlation',
       'Weld and fatigue failure investigation',
+      'Multibody dynamics, GD&T (ASME Y14.5) and tolerance stack-up',
     ],
   },
   {
     group: 'Product development and systems integration',
     items: [
-      'DFMEA and DVP&R; 1,000+ cycle durability validation',
+      'DFMEA and DVP&R; structural durability evaluation with 1,000+ prototype loading cycles',
       'Mechanical-hydraulic systems integration: structural loads, linkage and cylinder forces',
       'Subsystem interface ownership and integration',
       'DFM, DFA, APQP and PPAP supplier qualification',
@@ -210,23 +211,25 @@ export const competencies = [
   {
     group: 'Digital engineering',
     items: [
-      'Digital twin concepts: sensors, edge computing, cloud and ML',
+      'Digital twin prototype: sensors, edge computing, cloud and ML',
       'Instrumented prototype testing and data acquisition',
     ],
   },
 ]
 
-export const tools = ['Creo', 'SolidWorks', 'NX', 'AutoCAD', 'ANSYS', 'Abaqus', 'Teamcenter', 'Windchill']
+export const tools = ['Creo', 'SolidWorks', 'Siemens NX', 'Inventor', 'AutoCAD', 'ANSYS Workbench', 'Abaqus', 'Teamcenter', 'Windchill', 'SAP (user level)', 'MS Project', 'Python']
 
 export const education = [
-  { degree: 'Masters in Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
+  { degree: 'Master of Engineering, Mechanical Engineering Technology', school: 'Pittsburg State University' },
   { degree: 'MBA', school: 'Sullivan University' },
   { degree: 'B.E., Mechanical Engineering', school: 'University of Mumbai' },
 ]
 
 export const certifications = [
-  { name: 'AI Strategy', org: 'MIT xPRO' },
-  { name: 'AI Product Design', org: 'MIT xPRO' },
+  { name: 'AI Strategy and Product Innovation', org: 'MIT xPRO' },
+  { name: 'Designing AI Products', org: 'MIT xPRO' },
+  { name: 'Design of Welded Structures and Connections', org: 'Blodgett' },
+  { name: 'Principles of Leadership Excellence', org: 'MRA' },
 ]
 
 /** Management methodology, drawn from the Zoomlion role. */
@@ -235,7 +238,7 @@ export const leadershipPractices = [
     title: 'People leadership and development',
     points: [
       'Led a 12-person team of engineers, designers and an FEA analyst across the US and China.',
-      'Developed an Employee Development Program that was adopted by executive leadership and HR.',
+      'Established an Employee Development Program to identify competency gaps and build individual learning plans, later adopted by executive leadership and HR.',
       'Developed senior and lead engineers on technical and leadership tracks.',
       'Owned the department budget for tooling, software, capital equipment and external training.',
     ],
@@ -252,7 +255,7 @@ export const leadershipPractices = [
     title: 'Product development execution and validation',
     points: [
       'Translated DFMEA failure modes into DVP&R test requirements.',
-      'Ran 1,000+ cycle durability testing on instrumented prototypes.',
+      'Ran structural durability evaluation with 1,000+ loading cycles on instrumented prototypes.',
       'Moved simulation and prototype validation earlier, which helped cut one excavator development cycle from nine months to six.',
       'Delivered three product launches about 10–15% ahead of schedule.',
     ],
@@ -277,15 +280,15 @@ export type Project = {
 
 export const additionalProjects: Project[] = [
   {
-    title: '21-tonne excavator digital twin',
-    summary: 'Durability and reliability monitoring for heavy structural systems under dynamic loads.',
+    title: '21-tonne excavator digital twin prototype',
+    summary: 'Prototype for monitoring the durability and reliability of heavy structural systems under dynamic loads.',
     points: [
       'Sensor network for strain, vibration and pressure on structural components',
       'IoT gateways for real-time monitoring and cloud data analysis',
       'Digital twin model for anomaly detection and lifecycle prediction',
     ],
     tags: ['Digital twins', 'IoT integration', 'Structural monitoring'],
-    image: { src: img('digital-twin.png'), alt: 'Excavator digital twin IoT architecture: sensors, edge gateway, cloud and dashboard' },
+    image: { src: img('digital-twin.png'), alt: 'Excavator digital twin prototype IoT architecture: sensors, edge gateway, cloud and dashboard' },
   },
   {
     title: 'Cabin ergonomics and visibility',

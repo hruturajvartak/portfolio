@@ -41,8 +41,8 @@ export const caseStudies: CaseStudy[] = [
       'Design for manufacturing',
     ],
     highlights: [
-      { value: '12%', label: 'lower frame weight, in analysis' },
-      { value: '25%', label: 'lower overall peak stress, in FEA' },
+      { value: '12%', label: 'lower upper-frame weight than the baseline design, in analysis' },
+      { value: '25%', label: 'lower peak stress than the baseline design, in analysis' },
     ],
     intro: {
       heading: 'The challenge',
@@ -143,8 +143,8 @@ export const caseStudies: CaseStudy[] = [
             type: 'table',
             head: ['Engineering metric (analysis)', 'Result'],
             rows: [
-              ['Upper-frame weight', '12% reduction'],
-              ['Overall peak stress', '25% reduction'],
+              ['Upper-frame weight vs. baseline design', '12% reduction'],
+              ['Peak stress vs. baseline design', '25% reduction'],
               ['Baseline counterweight mounting stress', '211.55 MPa'],
               ['Optimized counterweight mounting stress', '179.20–188.73 MPa'],
               ['Local counterweight mounting stress', '10.8–15.3% reduction'],
@@ -152,7 +152,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             type: 'p',
-            text: 'These are analysis results. In analysis, the optimized design reduced structural mass and improved stress distribution while meeting the evaluated safety-factor, buckling and fatigue requirements. The 25% figure is the overall peak stress; the counterweight mounting reduction is a separate, local result. The project had not reached commercial field launch before my departure, so there are no field reliability or production results to report.',
+            text: 'These are analytical design outcomes comparing the baseline and optimized structural designs. Buckling and fatigue requirements were evaluated through engineering analysis. The 25% figure is the overall peak stress; the counterweight mounting reduction is a separate, local result. The project had not reached commercial field launch before my departure, so these results have not been validated in the field.',
           },
         ],
       },
@@ -171,8 +171,8 @@ export const caseStudies: CaseStudy[] = [
       'Subsystem integration',
     ],
     highlights: [
-      { value: '~92%', label: 'agreement between FEA and measured strain on one prototype' },
-      { value: '1,000+', label: 'durability test cycles' },
+      { value: '~92%', label: 'agreement between FEA and measured strain on the prototype boom and stick' },
+      { value: '1,000+', label: 'prototype loading cycles in structural durability evaluation' },
       { value: '40%', label: 'reduction in subsystem failures' },
     ],
     intro: {
@@ -267,7 +267,7 @@ export const caseStudies: CaseStudy[] = [
           },
           {
             type: 'p',
-            text: 'These refinements established approximately 92% agreement between FEA predictions and measured strain. Discrepancies were investigated systematically rather than resolved through arbitrary model adjustments.',
+            text: 'These refinements established approximately 92% agreement between FEA predictions and strain measured during physical validation of the prototype boom and stick. Discrepancies were investigated systematically rather than resolved through arbitrary model adjustments.',
           },
         ],
       },
@@ -305,7 +305,7 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'defs',
             items: [
-              { term: 'Durability and subsystem integration', text: 'More than 1,000 test cycles with inspections for cracking, permanent deformation and integration-related failures.' },
+              { term: 'Durability and subsystem integration', text: 'More than 1,000 repeated prototype loading cycles as part of structural durability evaluation, with inspections for cracking, permanent deformation and integration-related failures.' },
             ],
           },
           {
@@ -327,8 +327,8 @@ export const caseStudies: CaseStudy[] = [
             type: 'table',
             head: ['Engineering metric', 'Result'],
             rows: [
-              ['FEA-to-measured strain agreement (one prototype)', 'Approximately 92%'],
-              ['Structural durability test cycles', '1,000+'],
+              ['FEA-to-measured strain agreement (prototype boom and stick)', 'Approximately 92%'],
+              ['Prototype loading cycles (structural durability evaluation)', '1,000+'],
               ['Subsystem failures', '40% reduction'],
               ['Structural cracking during qualification', 'Zero observed'],
               ['Out-of-tolerance permanent deformation', 'Zero observed'],
@@ -355,8 +355,8 @@ export const caseStudies: CaseStudy[] = [
       'Supplier quality',
     ],
     highlights: [
-      { value: '61%', label: 'reduction in loading auger failures' },
-      { value: '63', label: 'failed augers investigated' },
+      { value: '61%', label: 'reduction in reported loading auger failures' },
+      { value: '63', label: 'augers investigated' },
       { value: 'Process', label: 'manufacturing-focused corrective action' },
     ],
     intro: {
@@ -376,7 +376,7 @@ export const caseStudies: CaseStudy[] = [
         },
         {
           type: 'p',
-          text: 'Field failures occurred between 400 and 800 operating hours, raising concerns about structural durability, manufacturing consistency and product reliability. The engineering challenge was to distinguish inadequate structural design from inconsistent manufacturing execution.',
+          text: 'Field failures occurred between approximately 400 and 800 operating hours, raising concerns about structural durability, manufacturing consistency and product reliability. The engineering challenge was to distinguish inadequate structural design from inconsistent manufacturing execution.',
         },
       ],
     },
@@ -384,7 +384,7 @@ export const caseStudies: CaseStudy[] = [
       {
         heading: 'Following the evidence',
         blocks: [
-          { type: 'p', text: 'Our investigation covered 63 failed augers. A recurring failure pattern emerged:' },
+          { type: 'p', text: 'The investigation covered 63 augers. A recurring failure pattern emerged:' },
           {
             type: 'ul',
             items: [
@@ -404,7 +404,7 @@ export const caseStudies: CaseStudy[] = [
         blocks: [
           {
             type: 'p',
-            text: 'Metallurgical examination of failed joints and their heat-affected zones revealed incomplete weld penetration. Fatigue beach marks provided additional evidence of progressive crack propagation under repeated loading.',
+            text: 'Metallurgical examination of failed joints and their heat-affected zones identified insufficient weld root penetration as the underlying manufacturing deficiency. Fatigue beach marks provided additional evidence of progressive crack propagation under repeated loading.',
           },
           {
             type: 'p',
@@ -455,11 +455,11 @@ export const caseStudies: CaseStudy[] = [
           {
             type: 'table',
             head: ['Engineering metric', 'Result'],
-            rows: [['Loading auger failures following corrective action', '61% reduction']],
+            rows: [['Reported loading auger failures following corrective action', '61% reduction']],
           },
           {
             type: 'p',
-            text: 'I identified weld penetration deficiencies and recommended corrective actions that resulted in a 61% reduction in failures. The fix addressed the manufacturing process and avoided an unnecessary structural redesign.',
+            text: 'I identified insufficient weld root penetration as the underlying manufacturing deficiency and recommended corrective actions that resulted in a 61% reduction in reported failures. The fix addressed the manufacturing process and avoided an unnecessary structural redesign.',
           },
         ],
       },
