@@ -437,16 +437,6 @@ export const caseStudies: CaseStudy[] = [
             type: 'p',
             text: 'The objective was to achieve the intended weld quality without unnecessary changes to the existing product architecture.',
           },
-          {
-            type: 'figures',
-            items: [
-              {
-                src: img('case-studies/auger-build-inspection.webp'),
-                alt: 'Raj Vartak inspecting a loading auger on a shop-floor bench',
-                caption: 'Inspecting a failed loading auger during the root-cause investigation at John Deere.',
-              },
-            ],
-          },
         ],
       },
       {
